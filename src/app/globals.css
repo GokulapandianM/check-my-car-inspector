@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior-y: contain;
+}
+
+/* Comfortable tap targets throughout — this app is used one-handed, in
+   the field, often in bright sunlight or with a cracked screen protector. */
+button,
+input,
+textarea,
+select {
+  font-size: 16px; /* also prevents iOS Safari's auto-zoom-on-focus */
+}
