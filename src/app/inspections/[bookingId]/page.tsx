@@ -32,6 +32,8 @@ function hasValue(item: TemplateItem, response: InspectionItemResponse | undefin
       return !!response.textValue;
     case "composite":
       return item.subItems.every((s) => response.subItemValues?.[s.id] !== undefined);
+    case "photo":
+      return response.photoKeys.length >= Math.max(1, item.photoCountMin);
     default:
       return false;
   }

@@ -20,7 +20,8 @@ export type InspectionItemStatus =
   | "damaged"
   | "not_checked";
 
-export type InspectionItemType = "status_select" | "number_input" | "composite" | "text_area";
+// "photo": photo-only item (e.g. the full front view used as the report cover).
+export type InspectionItemType = "status_select" | "number_input" | "composite" | "text_area" | "photo";
 
 export type InspectionRating = "excellent" | "good" | "fair" | "poor" | "critical";
 
